@@ -1,0 +1,73 @@
+region,sex,urban,rural,total,prior,pdf_page,small_rural
+India,Women,21.9,16.2,17.8,13.5,28,0
+India,Men,23.9,19.7,20.9,15.6,28,0
+Andhra Pradesh,Women,25.1,20.2,21.8,19.5,33,0
+Andhra Pradesh,Men,26.8,22.9,24.1,21.8,33,0
+Arunachal Pradesh,Women,11.9,10.9,11.2,8.4,37,0
+Arunachal Pradesh,Men,13.8,12.3,12.7,11.9,37,0
+Assam,Women,17.6,11.8,12.5,12.8,41,0
+Assam,Men,20.1,15.1,15.6,16.0,41,0
+Bihar,Women,17.0,12.6,13.1,12.7,45,0
+Bihar,Men,18.5,17.1,17.3,16.2,45,0
+Chhattisgarh,Women,21.3,15.0,16.2,9.0,49,0
+Chhattisgarh,Men,26.5,19.7,20.9,10.8,49,0
+Goa,Women,27.4,27.7,27.5,20.8,53,0
+Goa,Men,36.3,27.4,32.1,24.1,53,0
+Gujarat,Women,18.2,15.2,16.4,15.8,57,0
+Gujarat,Men,20.2,17.6,18.6,16.9,57,0
+Haryana,Women,18.2,15.9,16.7,11.9,61,0
+Haryana,Men,19.8,17.7,18.5,13.5,61,0
+Himachal Pradesh,Women,19.2,20.7,20.6,13.9,65,0
+Himachal Pradesh,Men,18.0,20.3,20.0,14.7,65,0
+Jharkhand,Women,19.2,14.0,15.0,10.2,69,0
+Jharkhand,Men,26.6,20.4,21.8,14.1,69,0
+Karnataka,Women,25.8,20.0,22.3,14.0,73,0
+Karnataka,Men,29.7,23.9,26.1,15.6,73,0
+Kerala,Women,29.5,28.2,28.9,24.8,77,0
+Kerala,Men,33.5,30.4,31.9,27.0,77,0
+Madhya Pradesh,Women,18.6,13.1,14.5,9.8,81,0
+Madhya Pradesh,Men,21.6,17.2,18.3,12.2,81,0
+Maharashtra,Women,19.3,14.1,16.0,12.4,85,0
+Maharashtra,Men,20.4,16.4,17.7,13.6,85,0
+Meghalaya,Women,10.4,6.3,7.1,9.5,89,0
+Meghalaya,Men,9.6,6.1,6.8,13.9,89,0
+Mizoram,Women,15.3,13.8,14.5,13.8,93,0
+Mizoram,Men,13.3,14.0,13.7,15.4,93,0
+Nagaland,Women,10.8,9.9,10.2,9.3,97,0
+Nagaland,Men,12.9,9.8,10.9,12.4,97,0
+Odisha,Women,26.2,21.0,21.7,14.0,101,0
+Odisha,Men,30.0,26.1,26.6,17.0,101,0
+Punjab,Women,21.9,20.9,21.3,14.7,105,0
+Punjab,Men,23.8,21.4,22.3,14.1,105,0
+Rajasthan,Women,13.0,9.6,10.4,7.2,109,0
+Rajasthan,Men,14.9,12.0,12.7,8.9,109,0
+Sikkim,Women,16.2,14.7,15.1,12.2,113,0
+Sikkim,Men,15.2,15.7,15.6,15.7,113,0
+Tamil Nadu,Women,27.9,23.0,25.2,20.7,117,0
+Tamil Nadu,Men,28.4,25.3,26.7,22.1,117,0
+Telangana,Women,22.6,18.6,19.6,14.7,121,0
+Telangana,Men,28.9,23.1,24.5,18.1,121,0
+Tripura,Women,25.8,17.9,19.6,17.7,125,0
+Tripura,Men,30.6,23.5,25.1,19.3,125,0
+Uttar Pradesh,Women,18.7,14.7,15.5,10.0,129,0
+Uttar Pradesh,Men,21.3,18.9,19.5,11.6,129,0
+Uttarakhand,Women,19.1,17.7,18.1,10.8,133,0
+Uttarakhand,Men,24.8,20.0,21.4,14.2,133,0
+West Bengal,Women,28.0,20.8,22.7,17.5,137,0
+West Bengal,Men,29.1,26.1,26.8,21.3,137,0
+Andaman and Nicobar Islands,Women,23.5,18.5,20.5,17.5,143,0
+Andaman and Nicobar Islands,Men,22.6,20.7,21.4,17.9,143,0
+Chandigarh,Women,17.7,20.0,17.8,19.0,147,1
+Chandigarh,Men,17.1,14.9,17.1,16.6,147,1
+Dadra & Nagar Haveli and Daman & Diu,Women,13.1,12.7,12.9,13.6,151,0
+Dadra & Nagar Haveli and Daman & Diu,Men,15.8,14.0,15.1,16.4,151,0
+Jammu and Kashmir,Women,17.0,11.9,13.0,8.7,155,0
+Jammu and Kashmir,Men,14.6,10.3,11.3,8.0,155,0
+Ladakh,Women,7.5,6.5,6.7,6.7,159,0
+Ladakh,Men,7.3,9.1,8.8,8.3,159,0
+Lakshadweep,Women,23.3,21.0,22.5,19.5,163,0
+Lakshadweep,Men,24.0,23.4,23.8,20.7,163,0
+NCT of Delhi,Women,19.0,21.0,19.0,12.2,167,0
+NCT of Delhi,Men,22.3,18.7,22.2,14.1,167,0
+Puducherry,Women,27.8,24.7,26.7,20.1,171,0
+Puducherry,Men,30.9,25.1,28.8,21.7,171,0
